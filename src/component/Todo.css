@@ -1,0 +1,90 @@
+body{
+   margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: rgb(115, 130, 158);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+.todo-container{
+    background-color: rgb(3, 3, 56);
+    width: 80vm;
+    margin: 5em auto;
+    border-radius: 10px;
+    padding: 10px;
+    color: white;
+}
+.header{
+    font-size: 2em;
+    text-align: center;
+}
+.input-container{
+    background: rgb(3, 3, 56);
+    padding: 0.5rem;
+    border-radius: 2em;
+    border: none;
+
+}
+.input{
+    font-size: 1.5em;
+    font-weight: bold;
+    color: black;
+    background-color: azure;
+    border: 2cap;
+    border-radius: 1em;
+    padding: .5em;
+    margin: 1em;
+    width: 80%;
+}
+.btn{
+    border-radius: 5px;
+    font-size: 1.5em;
+    margin: 0.5px;
+    padding: 0px 15px;
+    border: none;
+    cursor: pointer;
+    color: black;
+    
+    background-color: rgb(98, 103, 173);
+
+}
+.task-item{
+    font-size: 1.25em;
+    font-weight: bold;
+    font-style: italic;
+    color: rgb(234, 234, 222);
+    background-color: rgb(32, 28, 66);
+    border: 1px;
+    padding: 0.5em;
+    margin: 0.5em; 
+}
+.dl-btn{
+    border-radius: 5px;
+    font-size: 1em;
+    margin:0px 5px;
+    padding: 3px 5px;
+    border: none;
+    cursor: pointer;
+    color: black;
+    float: right;
+    background-color: rgb(140, 140, 135);
+}
+.task-item {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+}
+.task-item span {
+  flex: 1;
+  margin-left: 10px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
